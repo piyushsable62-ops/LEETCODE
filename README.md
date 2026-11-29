@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0227-basic-calculator-ii](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0242-valid-anagram) |
+| [0306-additive-number](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0306-additive-number) |
 | [0344-reverse-string](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0389-find-the-difference) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0079-word-search) |
 | [0113-path-sum-ii](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0113-path-sum-ii) |
 | [0216-combination-sum-iii](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0216-combination-sum-iii) |
+| [0306-additive-number](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0306-additive-number) |
 | [0494-target-sum](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0494-target-sum) |
 | [0526-beautiful-arrangement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0526-beautiful-arrangement) |
 | [1079-letter-tile-possibilities](https://github.com/piyushsable62-ops/LEETCODE/tree/master/1079-letter-tile-possibilities) |
