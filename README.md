@@ -515,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/piyushsable62-ops/LEETCODE/tree/master/0586-customer-placing-the-largest-number-of-orders) |
+| [1757-recyclable-and-low-fat-products](https://github.com/piyushsable62-ops/LEETCODE/tree/master/1757-recyclable-and-low-fat-products) |
 ## Merge Sort
 |  |
 | ------- |
