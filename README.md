@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -204,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/piyushsable62-ops/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3360-stone-removal-game](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3516-find-closest-person](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3516-find-closest-person) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/piyushsable62-ops/LEETCODE/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/piyushsable62-ops/LEETCODE/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2078-two-furthest-houses-with-different-colors](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Counting Sort
 |  |
 | ------- |
