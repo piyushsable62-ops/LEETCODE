@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3668-restore-finishing-order](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3668-restore-finishing-order) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-find-the-largest-almost-missing-integer](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3668-restore-finishing-order](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2567-minimum-score-by-changing-two-elements](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -376,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/piyushsable62-ops/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/piyushsable62-ops/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## String Matching
 |  |
 | ------- |
